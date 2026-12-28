@@ -179,7 +179,7 @@ static bool read_subtile(openslide_t *osr,
                                             level, tile_col, tile_row,
                                             &cache_entry);
   if (!tiledata) {
-    // Slides with multiple AOIs are sparse — tiles between AOIs are absent
+    // Slides with multiple AOIs are sparse - tiles between AOIs are absent
     // and must be filled with transparent pixels.
     bool is_missing;
     if (!_openslide_tiff_check_missing_tile(tiffl, tiff,
